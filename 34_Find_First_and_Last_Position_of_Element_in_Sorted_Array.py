@@ -30,7 +30,7 @@ class Solution:
         
         first =self.lower_bound(nums  ,target )
 
-        if first == -1:
+        if first == -1 or nums[first] != target:
             return[-1 ,-1]
         last =self.upper_bound(nums  ,target ) -1
 
